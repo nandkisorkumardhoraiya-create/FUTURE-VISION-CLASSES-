@@ -95,15 +95,15 @@ fun CoachingHeader(
               text = "FUTURE VISION CLASSES",
               fontFamily = PoppinsFontFamily,
               fontWeight = FontWeight.Bold,
-              fontSize = 17.sp,
-              letterSpacing = 0.8.sp,
+              fontSize = 15.sp,
+              letterSpacing = 0.4.sp,
               color = Color.White,
-              maxLines = 1,
+              maxLines = 2,
               overflow = TextOverflow.Ellipsis,
             )
             Text(
               text = "ऑनलाइन ऑब्जेक्टिव टेस्ट - कंकाल एवं मांसपेशी तंत्र",
-              style = MaterialTheme.typography.labelMedium,
+              style = MaterialTheme.typography.labelSmall,
               color = Color(0xFFD6E4F0),
               maxLines = 2,
               overflow = TextOverflow.Ellipsis,
@@ -112,12 +112,12 @@ fun CoachingHeader(
         }
 
         if (!isAdminMode) {
-          Spacer(modifier = Modifier.width(8.dp))
+          Spacer(modifier = Modifier.width(6.dp))
           OutlinedButton(
             onClick = onAdminClick,
             modifier = Modifier.testTag("admin_panel_button"),
             shape = RoundedCornerShape(50),
-            contentPadding = PaddingValues(horizontal = 12.dp, vertical = 6.dp),
+            contentPadding = PaddingValues(horizontal = 10.dp, vertical = 6.dp),
             border = ButtonDefaults.outlinedButtonBorder(enabled = true).copy(
               brush = SolidColor(Color.White.copy(alpha = 0.35f))
             ),
