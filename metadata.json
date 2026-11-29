@@ -1,0 +1,6 @@
+{
+  "name": "Future Vision",
+  "description": "Online objective MCQ test app in Hindi for Future Vision Classes on Skeletal and Muscular System, with instant grading, answer review, local persistence, and password-protected Admin Dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
